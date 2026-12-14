@@ -2,7 +2,7 @@
   "name": "poko-pea-search",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.15.1",
+  "packageManager": "pnpm@11.29.1",
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build --webpack",
